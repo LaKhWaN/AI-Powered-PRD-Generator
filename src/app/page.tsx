@@ -160,7 +160,7 @@ export default function Home() {
 
   if (generatedPRD) {
     return (
-      <div className="min-h-screen flex flex-col bg-gray-50">
+      <div className="min-h-screen flex flex-col bg-dark-950">
         <Header />
         <div className="flex-1">
           <PRDDisplay
@@ -175,20 +175,20 @@ export default function Home() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50">
+    <div className="min-h-screen flex flex-col bg-dark-950">
       <Header />
 
       <main className="flex-1 flex flex-col">
         {/* Navigation Tabs */}
-        <div className="bg-white border-b border-gray-200">
+        <div className="bg-dark-900 border-b border-dark-800">
           <div className="max-w-4xl mx-auto px-4">
             <div className="flex space-x-8">
               <button
                 onClick={() => setCurrentView("main")}
                 className={`py-4 px-1 border-b-2 font-medium text-sm transition-colors ${
                   currentView === "main"
-                    ? "border-primary-500 text-primary-600"
-                    : "border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300"
+                    ? "border-primary-500 text-primary-400"
+                    : "border-transparent text-gray-400 hover:text-gray-200 hover:border-dark-600"
                 }`}
               >
                 Generate PRD
@@ -197,8 +197,8 @@ export default function Home() {
                 onClick={() => setCurrentView("history")}
                 className={`py-4 px-1 border-b-2 font-medium text-sm transition-colors flex items-center space-x-2 ${
                   currentView === "history"
-                    ? "border-primary-500 text-primary-600"
-                    : "border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300"
+                    ? "border-primary-500 text-primary-400"
+                    : "border-transparent text-gray-400 hover:text-gray-200 hover:border-dark-600"
                 }`}
               >
                 <History className="w-4 h-4" />
@@ -208,8 +208,8 @@ export default function Home() {
                 onClick={() => setCurrentView("metrics")}
                 className={`py-4 px-1 border-b-2 font-medium text-sm transition-colors flex items-center space-x-2 ${
                   currentView === "metrics"
-                    ? "border-primary-500 text-primary-600"
-                    : "border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300"
+                    ? "border-primary-500 text-primary-400"
+                    : "border-transparent text-gray-400 hover:text-gray-700 hover:border-dark-600"
                 }`}
               >
                 <TrendingUp className="w-4 h-4" />
@@ -227,13 +227,13 @@ export default function Home() {
               <>
                 {/* Welcome Message */}
                 <div className="text-center mb-8">
-                  <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-full mb-4">
-                    <Sparkles className="w-8 h-8 text-primary-600" />
+                  <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-900/20 rounded-full mb-4">
+                    <Sparkles className="w-8 h-8 text-primary-400" />
                   </div>
-                  <h2 className="text-3xl font-bold text-gray-900 mb-3">
+                  <h2 className="text-3xl font-bold text-gray-100 mb-3">
                     Describe Your Product Idea
                   </h2>
-                  <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                  <p className="text-lg text-gray-400 max-w-2xl mx-auto">
                     Tell me about your product, feature, or project. I'll help
                     you create a comprehensive PRD tailored to your needs.
                   </p>
@@ -260,7 +260,7 @@ export default function Home() {
             {currentView === "main" && (
               <>
                 {/* Input Area */}
-                <div className="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 mb-6">
+                <div className="bg-dark-900 rounded-2xl shadow-sm border border-dark-800 p-6 mb-6">
                   <textarea
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
@@ -274,13 +274,13 @@ For example:
 • Timeline or goals you have in mind?
 
 The more details you provide, the better PRD I can generate for you!"
-                    className="w-full h-64 p-4 border border-gray-300 rounded-xl resize-none focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 text-gray-900 placeholder-gray-500"
+                    className="w-full h-64 p-4 border border-dark-600 rounded-xl resize-none focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 text-gray-100 placeholder-gray-400 bg-dark-800"
                     disabled={isGenerating}
                   />
 
                   {/* Character Count */}
                   <div className="text-right mt-2">
-                    <span className="text-sm text-gray-500">
+                    <span className="text-sm text-gray-400">
                       {input.length} characters
                     </span>
                   </div>
@@ -288,7 +288,7 @@ The more details you provide, the better PRD I can generate for you!"
 
                 {/* PRD Size Selection */}
                 <div className="mb-6">
-                  <label className="block text-sm font-medium text-gray-700 mb-3">
+                  <label className="block text-sm font-medium text-gray-300 mb-3">
                     Choose PRD Size:
                   </label>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -301,8 +301,8 @@ The more details you provide, the better PRD I can generate for you!"
                           disabled={isGenerating}
                           className={`p-4 rounded-xl border-2 transition-all duration-200 text-left ${
                             selectedSize === option.value
-                              ? "border-primary-500 bg-primary-50"
-                              : "border-gray-200 bg-white hover:border-primary-300 hover:bg-primary-25"
+                              ? "border-primary-500 bg-primary-900/20"
+                              : "border-dark-700 bg-dark-900 hover:border-primary-400 hover:bg-primary-900/10"
                           } ${
                             isGenerating
                               ? "opacity-50 cursor-not-allowed"
@@ -313,15 +313,15 @@ The more details you provide, the better PRD I can generate for you!"
                             <div
                               className={`p-2 rounded-lg ${
                                 selectedSize === option.value
-                                  ? "bg-primary-100"
-                                  : "bg-gray-100"
+                                  ? "bg-primary-800/30"
+                                  : "bg-dark-800"
                               }`}
                             >
                               <IconComponent
                                 className={`w-5 h-5 ${
                                   selectedSize === option.value
-                                    ? "text-primary-600"
-                                    : "text-gray-600"
+                                    ? "text-primary-400"
+                                    : "text-gray-400"
                                 }`}
                               />
                             </div>
@@ -329,8 +329,8 @@ The more details you provide, the better PRD I can generate for you!"
                               <h3
                                 className={`font-semibold ${
                                   selectedSize === option.value
-                                    ? "text-primary-900"
-                                    : "text-gray-900"
+                                    ? "text-primary-300"
+                                    : "text-gray-100"
                                 }`}
                               >
                                 {option.label}
@@ -338,8 +338,8 @@ The more details you provide, the better PRD I can generate for you!"
                               <p
                                 className={`text-sm ${
                                   selectedSize === option.value
-                                    ? "text-primary-700"
-                                    : "text-gray-600"
+                                    ? "text-primary-200"
+                                    : "text-gray-400"
                                 }`}
                               >
                                 {option.description}
@@ -377,8 +377,8 @@ The more details you provide, the better PRD I can generate for you!"
                 {(!process.env.NEXT_PUBLIC_GEMINI_API_KEY ||
                   process.env.NEXT_PUBLIC_GEMINI_API_KEY ===
                     "your_gemini_api_key_here") && (
-                  <div className="mt-6 p-4 bg-yellow-50 border border-yellow-200 rounded-lg">
-                    <p className="text-yellow-800 text-sm text-center">
+                  <div className="mt-6 p-4 bg-yellow-900/20 border border-yellow-700 rounded-lg">
+                    <p className="text-yellow-200 text-sm text-center">
                       <strong>Note:</strong> Please set your Gemini API key in
                       the .env.local file to use the AI generation feature.
                     </p>
@@ -387,7 +387,7 @@ The more details you provide, the better PRD I can generate for you!"
 
                 {/* Example Ideas */}
                 <div className="mt-12 text-center">
-                  <h3 className="text-lg font-semibold text-gray-900 mb-4">
+                  <h3 className="text-lg font-semibold text-gray-100 mb-4">
                     Need inspiration? Try these examples:
                   </h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto">
@@ -397,13 +397,13 @@ The more details you provide, the better PRD I can generate for you!"
                           "A mobile app that helps users track their daily water intake with smart reminders, social challenges, and health insights. Target audience is health-conscious millennials. Key features include hydration tracking, personalized reminders, social leaderboards, and integration with fitness apps."
                         )
                       }
-                      className="p-4 bg-white border border-gray-200 rounded-lg hover:border-primary-300 hover:bg-primary-25 transition-colors text-left"
+                      className="p-4 bg-dark-900 border border-dark-700 rounded-lg hover:border-primary-400 hover:bg-primary-900/10 transition-colors text-left"
                       disabled={isGenerating}
                     >
-                      <div className="font-medium text-gray-900 mb-1">
+                      <div className="font-medium text-gray-100 mb-1">
                         💧 Hydration Tracker App
                       </div>
-                      <div className="text-sm text-gray-600">
+                      <div className="text-sm text-gray-400">
                         Mobile app for tracking water intake
                       </div>
                     </button>
@@ -413,10 +413,10 @@ The more details you provide, the better PRD I can generate for you!"
                           "An AI-powered project management tool for remote teams that automatically schedules meetings, tracks project progress, and provides intelligent insights. Target users are remote team managers and project coordinators. Features include smart scheduling, progress tracking, team analytics, and Slack/Teams integration."
                         )
                       }
-                      className="p-4 bg-white border border-gray-200 rounded-lg hover:border-primary-300 hover:bg-primary-25 transition-colors text-left"
+                      className="p-4 bg-dark-900 border border-dark-700 rounded-lg hover:border-primary-400 hover:bg-primary-900/10 transition-colors text-left"
                       disabled={isGenerating}
                     >
-                      <div className="font-medium text-gray-900 mb-1">
+                      <div className="font-medium text-gray-100 mb-1">
                         🚀 AI Project Manager
                       </div>
                       <div className="text-sm text-gray-600">
