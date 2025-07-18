@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AI PRD Generator - Smart Product Requirements Document Generator",
+  title: "PRDly - Smart Product Requirements Document Generator",
   description:
     "Generate professional Product Requirements Documents (PRDs) with AI. Create small, mid, or large PRDs with smart AI technology. Save time on product documentation.",
   keywords: [
@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     "Project Planning",
     "Product Development",
   ],
-  authors: [{ name: "AI PRD Generator" }],
-  creator: "AI PRD Generator",
-  publisher: "AI PRD Generator",
+  authors: [{ name: "PRDly" }],
+  creator: "PRDly",
+  publisher: "PRDly",
   formatDetection: {
     email: false,
     address: false,
@@ -29,17 +29,17 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "AI PRD Generator - Smart Product Requirements Document Generator",
+    title: "PRDly - Smart Product Requirements Document Generator",
     description:
       "Generate professional Product Requirements Documents (PRDs) with AI. Create small, mid, or large PRDs with smart AI technology.",
     url: "/",
-    siteName: "AI PRD Generator",
+    siteName: "PRDly",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "AI PRD Generator",
+        alt: "PRDly",
       },
     ],
     locale: "en_US",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI PRD Generator - Smart Product Requirements Document Generator",
+    title: "PRDly - Smart Product Requirements Document Generator",
     description:
       "Generate professional Product Requirements Documents (PRDs) with AI. Create small, mid, or large PRDs with smart AI technology.",
     images: ["/og-image.png"],
@@ -87,7 +87,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebApplication",
-              name: "AI PRD Generator",
+              name: "PRDly",
               description: "Smart AI Product Requirements Document Generator",
               url: process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000",
               applicationCategory: "BusinessApplication",

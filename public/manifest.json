@@ -1,6 +1,6 @@
 {
-  "name": "AI PRD Generator - Smart Product Requirements Document Generator",
-  "short_name": "AI PRD Generator",
+  "name": "PRDly - Smart Product Requirements Document Generator",
+  "short_name": "PRDly",
   "description": "Generate professional Product Requirements Documents (PRDs) with AI. Create small, mid, or large PRDs with smart AI technology.",
   "start_url": "/",
   "display": "standalone",

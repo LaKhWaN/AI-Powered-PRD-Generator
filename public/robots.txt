@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ai-prd-generator.vercel.app/sitemap.xml 
+Sitemap: https://prdly.vercel.app/sitemap.xml 

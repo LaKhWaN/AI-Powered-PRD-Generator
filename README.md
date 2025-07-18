@@ -1,4 +1,4 @@
-# AI PRD Generator 🚀
+# PRDly 🚀
 
 A Smart AI-powered Product Requirements Document (PRD) Generator with a modern, ChatGPT-like interface that helps product managers and teams create professional PRDs quickly and efficiently.
 

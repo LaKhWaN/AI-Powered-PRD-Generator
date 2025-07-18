@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
           <div className="flex flex-col items-center md:items-start space-y-2">
             <div className="text-sm text-gray-400 flex items-center space-x-2">
-              <span>© {new Date().getFullYear()} AI PRD Generator</span>
+              <span>© {new Date().getFullYear()} PRDly</span>
               <span>•</span>
               <span>Built with</span>
               <Heart className="w-4 h-4 text-red-400 animate-pulse" />
