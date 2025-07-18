@@ -79,84 +79,104 @@ export default function MetricsDisplay() {
   const todayStats = getTodayStats();
 
   return (
-    <div className="bg-dark-900 rounded-xl shadow-sm border border-dark-800 p-6">
-      <div className="flex items-center space-x-2 mb-6">
-        <TrendingUp className="w-5 h-5 text-primary-400" />
-        <h3 className="text-lg font-semibold text-gray-100">
-          Platform Statistics
-        </h3>
+    <div className="card">
+      <div className="flex items-center justify-between mb-8">
+        <div className="flex items-center space-x-3">
+          <div className="bg-gradient-to-br from-primary-600 to-primary-700 p-2 rounded-xl">
+            <TrendingUp className="w-5 h-5 text-white" />
+          </div>
+          <div>
+            <h3 className="text-xl font-bold text-gray-100">
+              Platform Statistics
+            </h3>
+            <p className="text-sm text-gray-400">Real-time usage insights</p>
+          </div>
+        </div>
+        <div className="hidden md:flex items-center space-x-2 text-sm text-gray-400">
+          <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+          <span>Live Data</span>
+        </div>
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
-        <div className="text-center p-4 bg-primary-900/20 rounded-lg border border-primary-700/30">
-          <div className="flex items-center justify-center w-8 h-8 bg-primary-800/40 rounded-full mx-auto mb-2">
-            <FileText className="w-4 h-4 text-primary-400" />
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">
+        <div className="text-center p-6 bg-gradient-to-br from-primary-900/20 to-primary-800/10 rounded-2xl border border-primary-700/30 hover-lift group">
+          <div className="flex items-center justify-center w-12 h-12 bg-gradient-to-br from-primary-600 to-primary-700 rounded-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <FileText className="w-6 h-6 text-white" />
           </div>
-          <div className="text-2xl font-bold text-primary-300">
+          <div className="text-3xl font-bold text-primary-300 mb-2">
             {formatNumber(metrics.totalPRDsGenerated)}
           </div>
-          <div className="text-sm text-primary-200">PRDs Generated</div>
+          <div className="text-sm text-primary-200 font-medium">
+            PRDs Generated
+          </div>
         </div>
 
-        <div className="text-center p-4 bg-green-900/20 rounded-lg border border-green-700/30">
-          <div className="flex items-center justify-center w-8 h-8 bg-green-800/40 rounded-full mx-auto mb-2">
-            <Users className="w-4 h-4 text-green-400" />
+        <div className="text-center p-6 bg-gradient-to-br from-green-900/20 to-green-800/10 rounded-2xl border border-green-700/30 hover-lift group">
+          <div className="flex items-center justify-center w-12 h-12 bg-gradient-to-br from-green-600 to-green-700 rounded-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <Users className="w-6 h-6 text-white" />
           </div>
-          <div className="text-2xl font-bold text-green-300">
+          <div className="text-3xl font-bold text-green-300 mb-2">
             {formatNumber(metrics.totalUsers)}
           </div>
-          <div className="text-sm text-green-200">Active Users</div>
+          <div className="text-sm text-green-200 font-medium">Active Users</div>
         </div>
 
-        <div className="text-center p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
-          <div className="flex items-center justify-center w-8 h-8 bg-blue-800/40 rounded-full mx-auto mb-2">
-            <Calendar className="w-4 h-4 text-blue-400" />
+        <div className="text-center p-6 bg-gradient-to-br from-blue-900/20 to-blue-800/10 rounded-2xl border border-blue-700/30 hover-lift group">
+          <div className="flex items-center justify-center w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <Calendar className="w-6 h-6 text-white" />
           </div>
-          <div className="text-2xl font-bold text-blue-300">
+          <div className="text-3xl font-bold text-blue-300 mb-2">
             {todayStats.prdsGenerated}
           </div>
-          <div className="text-sm text-blue-200">Today's PRDs</div>
+          <div className="text-sm text-blue-200 font-medium">Today's PRDs</div>
         </div>
 
-        <div className="text-center p-4 bg-purple-900/20 rounded-lg border border-purple-700/30">
-          <div className="flex items-center justify-center w-8 h-8 bg-purple-800/40 rounded-full mx-auto mb-2">
-            <TrendingUp className="w-4 h-4 text-purple-400" />
+        <div className="text-center p-6 bg-gradient-to-br from-purple-900/20 to-purple-800/10 rounded-2xl border border-purple-700/30 hover-lift group">
+          <div className="flex items-center justify-center w-12 h-12 bg-gradient-to-br from-purple-600 to-purple-700 rounded-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+            <TrendingUp className="w-6 h-6 text-white" />
           </div>
-          <div className="text-2xl font-bold text-purple-300">
+          <div className="text-3xl font-bold text-purple-300 mb-2">
             {todayStats.newUsers}
           </div>
-          <div className="text-sm text-purple-200">New Users Today</div>
+          <div className="text-sm text-purple-200 font-medium">
+            New Users Today
+          </div>
         </div>
       </div>
 
-      <div className="border-t border-dark-700 pt-4">
-        <h4 className="text-sm font-medium text-gray-300 mb-3">
-          PRD Size Distribution
+      <div className="border-t border-dark-700 pt-6">
+        <h4 className="text-lg font-semibold text-gray-100 mb-4 flex items-center space-x-2">
+          <div className="w-1 h-6 bg-gradient-to-b from-primary-500 to-primary-600 rounded-full"></div>
+          <span>PRD Size Distribution</span>
         </h4>
-        <div className="grid grid-cols-3 gap-4">
-          <div className="text-center">
-            <div className="text-lg font-semibold text-gray-100">
+        <div className="grid grid-cols-3 gap-6">
+          <div className="text-center p-4 bg-dark-800 rounded-xl hover-lift">
+            <div className="text-2xl font-bold text-gray-100 mb-1">
               {metrics.sizeBreakdown.small}
             </div>
-            <div className="text-sm text-gray-400">Small PRDs</div>
+            <div className="text-sm text-gray-400 font-medium">Small PRDs</div>
           </div>
-          <div className="text-center">
-            <div className="text-lg font-semibold text-gray-100">
+          <div className="text-center p-4 bg-dark-800 rounded-xl hover-lift">
+            <div className="text-2xl font-bold text-gray-100 mb-1">
               {metrics.sizeBreakdown.medium}
             </div>
-            <div className="text-sm text-gray-400">Medium PRDs</div>
+            <div className="text-sm text-gray-400 font-medium">Medium PRDs</div>
           </div>
-          <div className="text-center">
-            <div className="text-lg font-semibold text-gray-100">
+          <div className="text-center p-4 bg-dark-800 rounded-xl hover-lift">
+            <div className="text-2xl font-bold text-gray-100 mb-1">
               {metrics.sizeBreakdown.large}
             </div>
-            <div className="text-sm text-gray-400">Large PRDs</div>
+            <div className="text-sm text-gray-400 font-medium">Large PRDs</div>
           </div>
         </div>
       </div>
 
-      <div className="text-xs text-gray-400 text-center mt-4">
-        Last updated: {new Date(metrics.lastUpdated).toLocaleString()}
+      <div className="text-xs text-gray-400 text-center mt-6 pt-4 border-t border-dark-700">
+        <div className="flex items-center justify-center space-x-2">
+          <div className="w-1 h-1 bg-primary-500 rounded-full"></div>
+          <span>Last updated: {new Date(metrics.lastUpdated).toLocaleString()}</span>
+          <div className="w-1 h-1 bg-primary-500 rounded-full"></div>
+        </div>
       </div>
     </div>
   );

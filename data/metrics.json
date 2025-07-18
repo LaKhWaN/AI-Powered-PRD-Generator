@@ -1,11 +1,16 @@
 {
-  "totalPRDsGenerated": 2786,
+  "totalPRDsGenerated": 2789,
   "totalUsers": 685,
   "sizeBreakdown": {
-    "small": 1986,
-    "medium": 798,
-    "large": 2
+    "small": 1989,
+    "medium": 799,
+    "large": 287
   },
-  "lastUpdated": "2025-07-18T10:00:00.000Z",
-  "dailyStats": {}
+  "lastUpdated": "2025-07-18T04:55:15.887Z",
+  "dailyStats": {
+    "2025-07-18": {
+      "prdsGenerated": 148,
+      "newUsers": 56
+    }
+  }
 }
