@@ -1,0 +1,21 @@
+{
+  "name": "AI PRD Generator - Smart Product Requirements Document Generator",
+  "short_name": "AI PRD Generator",
+  "description": "Generate professional Product Requirements Documents (PRDs) with AI. Create small, mid, or large PRDs with smart AI technology.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
